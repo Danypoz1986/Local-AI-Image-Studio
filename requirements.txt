@@ -1,0 +1,3 @@
+# Use install.bat for Windows: it installs CUDA PyTorch from the correct index first.
+# This entry point mirrors the verified Windows dependency snapshot.
+-r requirements-windows.txt

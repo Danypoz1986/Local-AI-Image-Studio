@@ -1,0 +1,50 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Secrets, machine-local configuration
+.env
+.env.*
+!.env.example
+*.token
+token
+*.pem
+*.key
+studio-local.bat
+
+# User files: may contain personal photos, prompts and paths
+outputs/
+exports/
+reports/
+presets/
+settings/
+
+# Downloaded models, external executables and caches
+.cache/
+cache/
+models/
+tools/
+*.safetensors
+*.ckpt
+*.bin
+*.onnx
+*.pth
+*.pt
+
+# IDE, logs, operating-system metadata
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
+Desktop.ini
